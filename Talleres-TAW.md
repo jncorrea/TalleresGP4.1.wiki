@@ -50,6 +50,7 @@ y finalmente exportamos el archivo en formato Turtle para subirlo a un repositor
 
 1. ###Creación de Web Services en Java
 
+Se generó un web Services en Java por medio del IDE Netbeans y Xampp, el cual se encargara de ofrecer acceso completo 
 1. ###Visualización de datos
 
 ##Conclusiones
