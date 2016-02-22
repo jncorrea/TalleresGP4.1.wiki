@@ -13,11 +13,7 @@ En el presente trabajo se pretende mejorar la visualización de datos estadísti
 
 ##Desarrollo
 
-1. ###Tecnologías Usadas
-
-
-
-1. ###Refinamiento y creación de datos
+###Refinamiento y creación de datos
 
 Primeramente se obtuvo la latitud y longitud de cada institución educativa, verificando que sus puntos de ubicación sean correctos en el mapa. Puntos que fueron recopilados desde google maps y en algunos casos desde las páginas oficiales de las universidades, tal como se muestra en la Figura 1.
 
@@ -48,7 +44,7 @@ y finalmente exportamos el archivo en formato Turtle para subirlo a un repositor
 
 **Figura 4.** _Resultado de consulta SPARQL en virtuoso (local)_
 
-1. ###Creación de Web Services en Java
+###Creación de Web Services en Java
 
 Se generó un web Services en Java por medio del IDE Netbeans y Xampp, el cual se encargara de ofrecer acceso completo a nuestra base de datos.
 Para la creación se realizaron los siguientes pasos:
@@ -60,6 +56,6 @@ Para la creación se realizaron los siguientes pasos:
 * Editando archivos Facade.java para personalizar el acceso a la base de datos con diferentes parámetros enviados por URL.
 * Probando servicio por medio de la opción "Test RESTful Web Services".
 
-1. ###Visualización de datos
+###Visualización de datos
 
 ##Conclusiones
