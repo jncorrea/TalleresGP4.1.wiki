@@ -80,6 +80,7 @@ Este portal WEB cuenta con las siguiente características:
 **Figura 8.** _Buscador de Universidades. (local)_
 
 * Mapa de Navegación.
+
 ![Mapa](https://68xhma.by3301.livefilestore.com/y3mjLFCTFZKC5SwxQAnL6hqOksqxeMzmU8jc-hk0Uz6YvDEeg2TY8-Ny6qHb0e7vSE5FicxxY0NnN1o81KwCuVIwySyeLYi-OuMT2Rn3HyllARFauVrKTnTnhBb3AuuPZbTTS_eRTlPQR0vnfAYCXbeEs5FNlTQ5yrDULNFTwlc9Gs?width=316&height=338&cropmode=none)
 
 **Figura 9.** _Mapa de navegación para un acceso fácil. (local)_
