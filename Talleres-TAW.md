@@ -50,7 +50,16 @@ y finalmente exportamos el archivo en formato Turtle para subirlo a un repositor
 
 1. ###Creación de Web Services en Java
 
-Se generó un web Services en Java por medio del IDE Netbeans y Xampp, el cual se encargara de ofrecer acceso completo 
+Se generó un web Services en Java por medio del IDE Netbeans y Xampp, el cual se encargara de ofrecer acceso completo a nuestra base de datos.
+Para la creación se realizaron los siguientes pasos:
+* Construcción de la base de datos relacional haciendo uso de MySQL, a través de phpMyAdmin.
+* Creación de un proyecto Java Web.
+* Conexión de la base de datos MySQL en java.
+* Creación de servicio RESTFul.
+* Configuración de Servidor GlashFish creando conexiones JDBC Pools y JDBC Resources.
+* Editando archivos Facade.java para personalizar el acceso a la base de datos con diferentes parámetros enviados por URL.
+* Probando servicio por medio de la opción "Test RESTful Web Services".
+
 1. ###Visualización de datos
 
 ##Conclusiones
