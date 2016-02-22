@@ -1,6 +1,4 @@
-
 # PROYECTO DE TALLERES DE GP 4.1 (TAW)
-
 
 
 
@@ -37,6 +35,18 @@ Para la creación de RDF, se hizo uso de los prefijos:
 * rdf (<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
 * x (<http://example.org/univranking/>)
 * foaf (<http://xmlns.com/foaf/0.1/>)
+
+y una URI base denominada <http://example.org/univranking/data/>.
+
+![creacionRDF](https://xcvj9w.bn1304.livefilestore.com/y3mflNn0qUR2jlqA6hDcGba2erS5E8Bro5ZUb2skY602Wc8TJGey-qsE052Hs4KBsGj58qpq3voMyThGiok5eaKA4V7nB8AMArhH8zp9n7iCFqxMg8EY3imKklXee1sn45LJHFaCT0pC_GL804qRnINxdLyYI_XU8Jwnh_PxsdQlVo?width=899&height=486&cropmode=none)
+
+**Figura 3.** _Esqueleto RDF en google refine_
+
+y finalmente exportamos el archivo en formato Turtle para subirlo a un repositorio semántico local (virtuoso), tal como se observa en la Figura 4.
+
+![Virtuoso](https://wsvj9w.bn1304.livefilestore.com/y3m4hyd06ltjpLnAKAnboJl0diqCgG3zbZ2w8DWRbcG_bxzRg3-KEBFemFz_soGi1OQsrZ-sqU1z9xggwUwZnmgNtTw9zIiZucs-OnnyvdZQnG4SUS-M98VvvnTOqRPTjqpepeXPsHz74KvrpHKP6oLBMEUEOz_wPUmxfZnVobwvUA?width=1160&height=670&cropmode=none)
+
+**Figura 4.** _Resultado de consulta SPARQL en virtuoso (local)_
 
 1. ###Creación de Web Services en Java
 
