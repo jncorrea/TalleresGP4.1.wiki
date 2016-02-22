@@ -52,12 +52,20 @@ Para la creación se realizaron los siguientes pasos:
 ![Base de Datos](https://5mxhma.by3301.livefilestore.com/y3mkbAQnEqKEMy7mGHVSNaBxrAB7iS0DaAEbh6ENcUrt7ukI_wt6R5kV4tp0CRyRIbF3OHhjJxCId3JaWcBTWr-vlFXsDm1vX95QJqC1pXOijmNyRtud2yfGF2fsxUB1EZHmG4okArtp5zT6sROGumDm1Vr9fETQ5YPfHPIhRMVXjo?width=1000&height=196&cropmode=none)
 
 **Figura 5.** _Base de Datos en MySQL (local)_
+
 * Creación de un proyecto Java Web.
 * Conexión de la base de datos MySQL en java.
 * Creación de servicio RESTFul.
 * Configuración de Servidor GlashFish creando conexiones JDBC Pools y JDBC Resources.
 * Editando archivos Facade.java para personalizar el acceso a la base de datos con diferentes parámetros enviados por URL.
+![Archivos Facade](https://5cxhma.by3301.livefilestore.com/y3max_533LAbI6djoFrgYZbhWsNEs3JDx1AKC5xYj31er78zDu1BaFuGxBtgPLH0TPTcG01vAjr7KQ_2jG4HvTepBzjasns-SnQsNM68sy5Q2nxr5_4RLffCLyXgxuxuKosgwIL-dOfnwfzGAurTF8bytw-2nwFf2wGWFIEW3jj5wQ?width=1338&height=624&cropmode=none)
+
+**Figura 6.** _Archivos Facade.java del servicio. (local)_
+
 * Probando servicio por medio de la opción "Test RESTful Web Services".
+![Test Web Service](https://58xhma.by3301.livefilestore.com/y3mPScp_vXqRc9WoBBQJmDaL1Py4ptHzKIabFpBRibYuqClb5Ct6AyDetjtUJaYvKKBzz_YNAOeu9cCC3thdTxGsOzjhBv1JwebF6DO0cTGY2v66bXi_I2mxZEWefkEHjoml7lVEEIqMYUG3-W6fN5YmxH8BsDbixIkjLJqoUZqasE?width=1366&height=646&cropmode=none)
+
+**Figura 7.** _Probando el Servicio Web. (local)_
 
 ###Visualización de datos
 
