@@ -49,7 +49,7 @@ y finalmente exportamos el archivo en formato Turtle para subirlo a un repositor
 Se generó un web Services en Java por medio del IDE Netbeans y Xampp, el cual se encargara de ofrecer acceso completo a nuestra base de datos.
 Para la creación se realizaron los siguientes pasos:
 * Construcción de la base de datos relacional haciendo uso de MySQL, a través de phpMyAdmin.
-![Base de Datos](https://www.dropbox.com/s/u61yw03r1fw5pma/bd.PNG?dl=0)
+![Base de Datos](https://5mxhma.by3301.livefilestore.com/y3mkbAQnEqKEMy7mGHVSNaBxrAB7iS0DaAEbh6ENcUrt7ukI_wt6R5kV4tp0CRyRIbF3OHhjJxCId3JaWcBTWr-vlFXsDm1vX95QJqC1pXOijmNyRtud2yfGF2fsxUB1EZHmG4okArtp5zT6sROGumDm1Vr9fETQ5YPfHPIhRMVXjo?width=1000&height=196&cropmode=none)
 
 **Figura 5.** _Base de Datos en MySQL (local)_
 * Creación de un proyecto Java Web.
